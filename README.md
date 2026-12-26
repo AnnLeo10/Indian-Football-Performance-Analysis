@@ -51,7 +51,7 @@ To keep manual video tagging consistent across all four matches, every event was
   * `41:10` — Turnover leading to Pedro sprint goal
   * `57:16` — Mispass leading to Samuel Lino goal
 * **Key Observation:** 2 out of 5 dangerous Brazilian shots were saved/missed (40%), though often only 1–2 defenders were positioned deep inside the box.
-* **Positive Point:** Relatively fewer mispasses and fouls seen in the highlight sequences.
+* **Positive Point:** Relatively fewer mispasses seen in the highlight sequences.
 
 ### Match 2: India 1–6 Uruguay (06 Oct 2026 · Kolkata)
 * **Rule 1 — Fast Counter-Attacks:**
