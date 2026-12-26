@@ -79,7 +79,7 @@ To keep manual video tagging consistent across all four matches, every event was
   * `61:45`, `63:04`, `73:54`, `80:13` — Shots inside box
 * **Rule 3 — Cheap Giveaways in Own Half (1):**
   * `08:55` — Turnover inside India’s own half.
-* **Key Observation:** New Zealand played almost exclusively inside India's penalty box to create and finish chances.
+* **Key Observation:** New Zealand played almost exclusively inside India's box to create and finish chances.
 * **Positive Point:** India attempted good long-range shots, and the goalkeeper produced notable saves.
 
 ### Match 4 (Post-Match Review): New Zealand 3–0 India (15 Nov 2026 · Christchurch)
