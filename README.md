@@ -9,7 +9,7 @@
 ---
 
 ## Core Analyst Question
-> *Where does India lose the ball and leave space at the back that leads directly to goals and dangerous chances?*
+> Where does India lose the ball and leave space at the back that leads directly to goals and dangerous chances?
 
 ---
 
