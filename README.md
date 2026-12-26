@@ -95,12 +95,13 @@ To keep manual video tagging consistent across all four matches, every event was
 * **Rule 3 — Cheap Giveaways in Own Half (2):**
   * `48:52` — Careless pass inside own half
   * `58:20` — Careless pass inside own half
+* **Key Observation:** New Zealand mostly played outside India's box unlike the previous match but didn't do well so New Zealand is better inside boxes.
 * **Honest Self-Review (What Surprised Me):**
-  Coming in after conceding 15 goals across the first three matches, I expected India's defence to struggle in the same way. Instead, defensive shape and goalkeeper shot-stopping were noticeably better in Christchurch—even though own-half turnovers (`48:52`, `58:20`) and New Zealand's threat inside the box (including Surman's `21:56` corner goal) still decided the match.
+  Coming in after conceding 15 goals across the first three matches, I expected India's defence to struggle in the same way. Instead, defensive shape and goalkeeper shot-stopping were noticeably better in Christchurch even though own-half turnovers (`48:52`, `58:20`) and New Zealand's threat inside the box (including Surman's `21:56` corner goal) still decided the match.
 
 ---
 
-## Coaching Priorities
+## Recommendations 
 1. **Cut Own-Half Turnovers:** Eliminate careless passes in defensive areas (`48:52`, `58:20`).
-2. **Tighten Box & Set-Piece Marking:** Track dangerous strikers inside the box (Chris Wood `41:28`) and defend corners tighter (`21:56`).
+2. **Tighten Box & Set-Piece Marking:** Track dangerous strikers inside the box.
 3. **Build on Positives:** Maintain the improved defensive shape and goalkeeper resilience shown in Match 4.
