@@ -1,10 +1,10 @@
-# Indian-Football-Performance-Analysis
+# Indian Football Performance Analysis
 # Performance Analysis: Indian Men’s National Team (Oct–Nov 2026)
 
 **Name:** Ann Leo  
 **Scope:** 4-Match Losing Run (International Friendlies)  
 **Source:** Official Match Highlights (not full match footage)  
-**Presentation / Report PDF:** [Presentation - India's 4-Match Losing Run.pdf](https://github.com/user-attachments/files/36863441/Presentation.-.India.s.4-Match.Losing.Run.pdf)
+**Presentation PDF:** [Presentation - India's 4-Match Losing Run.pdf](https://github.com/user-attachments/files/36863441/Presentation.-.India.s.4-Match.Losing.Run.pdf)
 
 ---
 
@@ -90,7 +90,7 @@ To keep manual video tagging consistent across all four matches, every event was
   * `21:56` — Surman corner goal
   * `24:15` — Shot inside box
   * `39:36` — Jersey #13 goal
-  * `41:28` — Chris Wood goal *(inside the penalty box)*
+  * `41:28` — Chris Wood goal 
   * `57:10`, `85:34` — Shots inside box
 * **Rule 3 — Cheap Giveaways in Own Half (2):**
   * `48:52` — Careless pass inside own half
